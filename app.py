@@ -83,6 +83,7 @@ if uploaded_file is not None:
     st.subheader("🤖 AI Insights")
     st.caption("Key findings from your customer reviews")
     insights=generate_insights(reviews)
+    insights = insights.replace("<br>", "").replace("<br/>", "").replace("<br />", "")
     with st.container(border=True):
          st.markdown(insights)
 st.divider()
