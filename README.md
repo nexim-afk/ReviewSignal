@@ -21,6 +21,8 @@ ReviewSignal is an AI-powered application that analyses customer reviews using m
 - Streamlit
 - Hugging Face Transformers
 - Scikit-learn
+- TF-IDF Vectorization
+- K-Means Clustering
 - Google Gemini API
 - Pandas
 
@@ -52,6 +54,11 @@ ReviewSignal is an AI-powered application that analyses customer reviews using m
 2. Let ReviewSignal analyse the reviews.
 3. Explore sentiment results, clusters and AI-generated insights.
 4. Download the analysed results.
+
+## Limitations
+
+- Gemini API usage is subject to token and rate limits.
+- Large datasets may take longer to process.
 
 ## Author
 
