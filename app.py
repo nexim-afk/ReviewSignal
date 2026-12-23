@@ -56,7 +56,7 @@ if uploaded_file is not None:
     table["cluster"]=groups
     table["topics"]=[topics[i] for i in groups]
     st.dataframe(table,hide_index=True,width="stretch")
-    st.download_button("⬇️ Download Analysis Results",data=table.to_csv(index=False),file_name="reviewsignal_results.csv", mime="text/csv")
+    st.download_button("⬇️ Download Analysis Results",data=table.to_csv(index=False),file_name="reviewsignal_results.csv", mime="text/csv",on_click="ignore")
     counts=pd.DataFrame(final_results)["sentiment"].value_counts()
     st.subheader("Customer Review Summary")
     total=len(reviews)
