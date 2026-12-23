@@ -55,6 +55,14 @@ ReviewSignal is an AI-powered application that analyses customer reviews using m
 3. Explore sentiment results, clusters and AI-generated insights.
 4. Download the analysed results.
 
+## Screenshots
+
+### Dashboard
+![ReviewSignal Dashboard](reviewsignal_dashboard.png)
+
+### AI Insights
+![AI Insights](reviewsignal_insights.png)
+
 ## Limitations
 
 - Gemini API usage is subject to token and rate limits.
